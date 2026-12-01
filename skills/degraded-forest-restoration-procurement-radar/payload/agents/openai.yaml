@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "退化林修复招投标商机雷达"
+display_name_en: "Degraded Forest Restoration Tender Radar"
+short_description: "退化林修复招中标快查，核验修复对象、作业措施、苗木物资、工期验收和金额口径"
+description: "查询退化林修复、退化林分修复、低质低效林改造、森林质量提升和明确相关的调查设计、施工、监理监测、验收审计等招中标线索。默认全国近30天第1页，按需核验修复对象、小班与面积、退化类型、作业设计、疏伐补植、抚育改造、苗木物资、技术标准、工期验收、资质人员和金额口径；区分调查设计、修复施工、配套采购、监理监测和验收服务，不把未明确关联的普通造林绿化、园林景观、单纯苗木采购或森林防火病虫害项目默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机或修复成效结论。"
+default_prompt: "使用 $degraded-forest-restoration-procurement-radar 查询退化林修复招投标商机，默认全国近30天第1页，并按需核验修复对象、作业措施、苗木物资、工期验收和金额口径。"
+examples_zh:
+- "查询河北近30天退化林修复招投标商机，先展示第1页，并按调查设计、修复施工、苗木物资、监理监测和验收服务分类。"
+- "核验我提供的退化林修复公告，整理修复对象、小班面积、退化类型、作业设计、疏伐补植、抚育管护、苗木规格、工期验收、资质人员和价格口径。"
+- "分析退化林修复招中标情况，未指定时间时默认近6个月，区分调查设计、修复施工、配套采购、监理监测和验收审计，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find degraded forest restoration tender opportunities in Hebei from the past 30 days, starting with page one and grouping survey or design, restoration works, seedlings or materials, supervision or monitoring, and acceptance services."
+- "Check my degraded forest restoration notice for stated restoration targets, compartments and area, degradation type, operation design, thinning and replanting, tending, seedling specifications, schedule and acceptance, personnel qualifications, and price basis."
+- "Analyze degraded forest restoration tenders and awards, defaulting to the past six calendar months when unspecified, separating survey and design, restoration works, supporting procurement, supervision or monitoring, and acceptance or audit while disclosing coverage and amount-comparability limits."
+interface:
+  display_name: "退化林修复招投标商机雷达"
+  short_description: "退化林修复招中标快查，核验修复对象、作业措施、苗木物资、工期验收和金额口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $degraded-forest-restoration-procurement-radar 查询退化林修复招投标商机，默认全国近30天第1页，并按需核验修复对象、作业措施、苗木物资、工期验收和金额口径。"
